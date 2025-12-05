@@ -1,0 +1,179 @@
+/* ==================== BEGINSECTION COMPONENT ==================== */
+
+.beginsection-wrapper {
+  position: relative;
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  overflow: hidden;
+}
+
+.beginsection-hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: brightness(0.85) blur(3px);
+  z-index: 0;
+}
+
+.beginsection-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(28, 54, 55, 0.5);
+  z-index: 1;
+}
+
+.beginsection-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.beginsection-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 10;
+}
+
+.beginsection-content {
+  text-align: center;
+}
+
+.beginsection-icon-wrapper {
+  margin-bottom: 30px;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.3));
+}
+
+.beginsection-title {
+  font-size: 52px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 50px 0;
+  line-height: 1.3;
+  letter-spacing: -0.5px;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  font-family: Georgia, serif;
+}
+
+.beginsection-button-group {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.beginsection-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px 32px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 280px;
+  font-family: inherit;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.beginsection-button-primary {
+  background: rgba(255, 255, 255, 0.95);
+  color: #4a5d23;
+  border: 2px solid transparent;
+}
+
+.beginsection-button-primary:hover {
+  background: rgba(255, 255, 255, 1);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+.beginsection-button-secondary {
+  background: transparent;
+  color: #ffffff;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+}
+
+.beginsection-button-secondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+.beginsection-arrow {
+  transition: transform 0.3s ease;
+}
+
+.beginsection-button:hover .beginsection-arrow {
+  transform: translateX(4px);
+}
+
+/* ==================== RESPONSIVE DESIGN ==================== */
+
+@media (max-width: 768px) {
+  .beginsection-wrapper {
+    min-height: 60vh;
+    padding: 60px 20px;
+  }
+
+  .beginsection-title {
+    font-size: 42px;
+  }
+
+  .beginsection-button-group {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .beginsection-button {
+    width: 100%;
+    max-width: 320px;
+  }
+}
+
+@media (max-width: 480px) {
+  .beginsection-wrapper {
+    min-height: 50vh;
+    padding: 40px 20px;
+  }
+
+  .beginsection-title {
+    font-size: 32px;
+    margin-bottom: 40px;
+  }
+
+  .beginsection-icon-wrapper {
+    margin-bottom: 20px;
+  }
+
+  .beginsection-icon-wrapper svg {
+    width: 60px;
+    height: 60px;
+  }
+
+  .beginsection-button {
+    font-size: 15px;
+    padding: 14px 28px;
+    min-width: auto;
+  }
+}

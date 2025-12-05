@@ -1,0 +1,74 @@
+/* Footer.css */
+
+.footer-wrapper {
+  background: linear-gradient(135deg, #121212 0%, #000000 100%);
+  padding: 30px 20px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.footer-text {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+.footer-link {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  margin: 0 8px;
+  transition: color 0.3s ease;
+  font-weight: 500;
+}
+
+.footer-link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.footer-separator {
+  color: rgba(255, 255, 255, 0.5);
+  margin: 0 4px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .footer-wrapper {
+    padding: 25px 15px;
+  }
+
+  .footer-text {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .footer-link {
+    margin: 0 5px;
+  }
+
+  .footer-separator {
+    margin: 0 3px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-wrapper {
+    padding: 20px 10px;
+  }
+
+  .footer-text {
+    font-size: 13px;
+  }
+
+  .footer-link {
+    display: inline-block;
+    margin: 2px 5px;
+  }
+}
